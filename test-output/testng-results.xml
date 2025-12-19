@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="4" failed="2" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-19T12:00:45 IST" name="Default suite" finished-at="2025-12-19T12:01:35 IST" duration-ms="49753">
+    <groups>
+    </groups>
+    <test started-at="2025-12-19T12:00:45 IST" name="Default test" finished-at="2025-12-19T12:01:35 IST" duration-ms="49753">
+      <class name="com.runner.NaukriRunner">
+        <test-method is-config="true" signature="setupProperty()[pri:0, instance:com.runner.NaukriRunner@7dc0f706]" started-at="2025-12-19T12:00:45 IST" name="setupProperty" finished-at="2025-12-19T12:00:54 IST" duration-ms="9300" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setupProperty -->
+        <test-method signature="validLoginTestMethod()[pri:1, instance:com.runner.NaukriRunner@7dc0f706]" started-at="2025-12-19T12:00:54 IST" name="validLoginTestMethod" finished-at="2025-12-19T12:01:01 IST" duration-ms="7065" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validLoginTestMethod -->
+        <test-method signature="validProfileUpdate()[pri:2, instance:com.runner.NaukriRunner@7dc0f706]" started-at="2025-12-19T12:01:01 IST" name="validProfileUpdate" finished-at="2025-12-19T12:01:03 IST" duration-ms="1868" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validProfileUpdate -->
+        <test-method signature="validHeadline()[pri:4, instance:com.runner.NaukriRunner@7dc0f706]" started-at="2025-12-19T12:01:03 IST" name="validHeadline" finished-at="2025-12-19T12:01:10 IST" duration-ms="7214" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validHeadline -->
+        <test-method signature="keySkills()[pri:5, instance:com.runner.NaukriRunner@7dc0f706]" started-at="2025-12-19T12:01:10 IST" name="keySkills" finished-at="2025-12-19T12:01:13 IST" duration-ms="2788" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- keySkills -->
+        <test-method signature="employeementUpdate()[pri:6, instance:com.runner.NaukriRunner@7dc0f706]" started-at="2025-12-19T12:01:13 IST" name="employeementUpdate" finished-at="2025-12-19T12:01:14 IST" duration-ms="1265" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[ERROR: OCCURS DURING WHILE CLICKING THE ELEMENT]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: ERROR: OCCURS DURING WHILE CLICKING THE ELEMENT
+at org.junit.Assert.fail(Assert.java:89)
+at com.base.Base_Class.clickOnElement(Base_Class.java:200)
+at com.pageobjectmodel.EmployeementPage.validEmployement(EmployeementPage.java:57)
+at com.runner.NaukriRunner.employeementUpdate(NaukriRunner.java:42)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- employeementUpdate -->
+        <test-method signature="profileSummaryUpdate()[pri:10, instance:com.runner.NaukriRunner@7dc0f706]" started-at="2025-12-19T12:01:15 IST" name="profileSummaryUpdate" finished-at="2025-12-19T12:01:35 IST" duration-ms="20121" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[ERROR: OCCURS DURING WHILE EXPLICIT WAIT]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: ERROR: OCCURS DURING WHILE EXPLICIT WAIT
+at org.junit.Assert.fail(Assert.java:89)
+at com.base.Base_Class.explicitWait(Base_Class.java:267)
+at com.pageobjectmodel.ProfielSummaryPage.validProfileSummary(ProfielSummaryPage.java:29)
+at com.runner.NaukriRunner.profileSummaryUpdate(NaukriRunner.java:58)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- profileSummaryUpdate -->
+        <test-method is-config="true" signature="closeBrowserTestMethod()[pri:0, instance:com.runner.NaukriRunner@7dc0f706]" started-at="2025-12-19T12:01:35 IST" name="closeBrowserTestMethod" finished-at="2025-12-19T12:01:35 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowserTestMethod -->
+      </class> <!-- com.runner.NaukriRunner -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
